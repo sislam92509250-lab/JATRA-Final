@@ -1,0 +1,46 @@
+{
+  "name": "jatra",
+  "version": "1.0.0",
+  "private": true,
+  "engines": {
+    "node": "24.x"
+  },
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "typecheck": "tsc --noEmit",
+    "test": "node --import tsx tests/jatra.test.ts"
+  },
+  "dependencies": {
+    "@fontsource-variable/antonio": "6.0.1",
+    "@fontsource-variable/manrope": "6.0.0",
+    "@fontsource/noto-sans-bengali": "6.0.1",
+    "@react-three/drei": "10.7.9",
+    "@react-three/fiber": "9.8.2",
+    "@react-three/postprocessing": "3.2.4",
+    "@supabase/supabase-js": "2.121.0",
+    "framer-motion": "15.0.4",
+    "gsap": "3.15.1",
+    "lenis": "1.3.32",
+    "lucide-react": "1.98.0",
+    "next": "16.5.3",
+    "postprocessing": "6.39.6",
+    "qrcode.react": "4.2.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "three": "0.187.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "4.3.5",
+    "@types/node": "22.20.8",
+    "@types/react": "19.3.4",
+    "@types/react-dom": "19.3.0",
+    "@types/three": "0.187.0",
+    "postcss": "8.5.35",
+    "tailwindcss": "4.3.5",
+    "tsx": "4.23.18",
+    "typescript": "5.9.3"
+  },
+  "type": "module"
+}
